@@ -17,3 +17,4 @@
 Chú nhà là phiên bản tuyệt vời nhất – đừng quên điều đó nha!
 
 > _Từ: Một người âm thầm cổ vũ bạn._
+<img width="2560" height="1706" alt="image" src="https://github.com/user-attachments/assets/4c5a0c74-1007-40e1-8264-a040afe7042c" />
