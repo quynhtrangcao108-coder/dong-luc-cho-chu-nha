@@ -2,9 +2,9 @@
 
 ---
 
-## 📌 Những câu nói động lực dành riêng:
+## 📌 Ghi nhớ đóa
 
-> 🐣 **"Cố lên chú nhà mình!"**  
+> 🐣 **"Cố lơnnnnnnn!"**  
 > 🧠 **"Chú nhà mình giỏi nhất!"**  
 > 🚫 **"Chú nhà hem được buồn!"**  
 > 🏃‍♂️ **"Sắp thoát khỏi tư bản òi!"**  
@@ -13,8 +13,8 @@
 
 ---
 
-### 🫶 Gửi bạn một chút năng lượng tích cực mỗi ngày  
-Chú nhà là phiên bản tuyệt vời nhất – đừng quên điều đó nha!
+### 🫶 Gửi chú nhà một chút năng lượng 
+hẹ hẹ
 
-> _Từ: Một người âm thầm cổ vũ bạn._
+> _Từ: Một mỹ nữ xênh đẹp giấu tên._
 <img width="2560" height="1706" alt="image" src="https://github.com/user-attachments/assets/4c5a0c74-1007-40e1-8264-a040afe7042c" />
